@@ -6,22 +6,14 @@
 
 <p>
   <a href="https://www.linkedin.com/in/intisar-abdulraheem-97a30a204"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
-  <img src="https://img.shields.io/badge/Jeddah%2C%20Saudi%20Arabia-Willing%20to%20Relocate%20to%20Riyadh-203A43?style=flat-square&amp;logo=googlemaps&amp;logoColor=white" alt="Jeddah, Saudi Arabia — willing to relocate to Riyadh" />
+  <img src="https://img.shields.io/badge/Jeddah%2C%20Saudi%20Arabia-203A43?style=flat-square&amp;logo=googlemaps&amp;logoColor=white" alt="Jeddah, Saudi Arabia" />
 </p>
 
 </div>
 
 ## About
 
-I am an **AI Solutions Development Specialist** based in Jeddah, Saudi Arabia, and willing to relocate to Riyadh. I design and build practical AI systems — LLM agents, MCP servers, and retrieval-augmented generation (RAG) applications — that connect models to real data, tools, and workflows.
-
-## What I Build
-
-| Area | Focus |
-| --- | --- |
-| **MCP Servers** | Model Context Protocol servers that expose tools, data, and APIs to LLM applications in a structured, reusable way |
-| **RAG Systems** | Retrieval pipelines over structured and unstructured data, with metadata-aware indexing and source-cited answers |
-| **Agents & Automation** | LLM agents and workflow automation with Python, JavaScript, n8n, and API integrations that reduce manual work |
+I am an **AI Solutions Development Specialist** based in Jeddah, Saudi Arabia. I design and build practical AI systems — LLM agents, MCP servers, and retrieval-augmented generation (RAG) applications — that connect models to real data, tools, and workflows.
 
 ## Featured Projects
 
@@ -65,7 +57,7 @@ A tabular RAG research assistant for semantic search and question answering over
 ## Connect
 
 - **LinkedIn:** [linkedin.com/in/intisar-abdulraheem-97a30a204](https://www.linkedin.com/in/intisar-abdulraheem-97a30a204)
-- **Location:** Jeddah, Saudi Arabia · Willing to relocate to Riyadh
+- **Location:** Jeddah, Saudi Arabia
 
 <div align="center">
 

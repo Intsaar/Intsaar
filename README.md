@@ -54,11 +54,6 @@ A tabular RAG research assistant for semantic search and question answering over
 - **B.S. in Computer Science** (in progress, expected June 2028)
 - **KAUST Academy** — AI Specialization training
 
-## Connect
-
-- **LinkedIn:** [linkedin.com/in/intisar-abdulraheem-97a30a204](https://www.linkedin.com/in/intisar-abdulraheem-97a30a204)
-- **Location:** Jeddah, Saudi Arabia
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0D1117&amp;height=80&amp;section=footer&amp;fontColor=36BCF7" alt="" width="100%" />

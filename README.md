@@ -41,21 +41,21 @@ A tabular RAG research assistant for semantic search and question answering over
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=py,js,git,github&amp;theme=dark" alt="Python, JavaScript, Git, and GitHub" />
-
-<br /><br />
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black" alt="JavaScript" />
-<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&amp;logo=n8n&amp;logoColor=white" alt="n8n" />
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square" alt="LangChain" />
-<img src="https://img.shields.io/badge/ChromaDB-FF6B35?style=flat-square" alt="ChromaDB" />
-<img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&amp;logo=telegram&amp;logoColor=white" alt="Telegram" />
-<img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&amp;logo=googlegemini&amp;logoColor=white" alt="Gemini" />
-<img src="https://img.shields.io/badge/MCP-Model%20Context%20Protocol-6C63FF?style=flat-square" alt="Model Context Protocol" />
-<img src="https://img.shields.io/badge/RAG-Retrieval--Augmented%20Generation-008080?style=flat-square" alt="Retrieval-Augmented Generation" />
+<img src="https://skillicons.dev/icons?i=py,js,pytorch,git,github&amp;theme=dark" alt="Python, JavaScript, PyTorch, Git, and GitHub" />
 
 </div>
+
+**AI / LLM**
+
+![LLM Agents](https://img.shields.io/badge/LLM%20Agents-203A43?style=flat-square) ![MCP](https://img.shields.io/badge/MCP-Model%20Context%20Protocol-6C63FF?style=flat-square) ![RAG](https://img.shields.io/badge/RAG-Retrieval--Augmented%20Generation-008080?style=flat-square) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square) ![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6B35?style=flat-square) ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![OpenRouter](https://img.shields.io/badge/OpenRouter-6467F2?style=flat-square) ![OpenCode](https://img.shields.io/badge/OpenCode-0D1117?style=flat-square) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![Computer Vision](https://img.shields.io/badge/Computer%20Vision-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+**Tools / Platforms**
+
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white) ![APIs](https://img.shields.io/badge/APIs-Integration-2C5364?style=flat-square) ![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white) ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
 ## Education
 

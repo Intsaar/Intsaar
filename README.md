@@ -51,8 +51,8 @@ A tabular RAG research assistant for semantic search and question answering over
 
 ## Education
 
-- **B.S. in progress** — expected June 2028
-- **GPA:** 3.93
+- **B.S. in Computer Science** (in progress, expected June 2028)
+- **KAUST Academy** — AI Specialization training
 
 ## Connect
 

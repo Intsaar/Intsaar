@@ -1,33 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0D1117&amp;height=160&amp;section=header&amp;text=Intisar%20Abdulraheem&amp;fontSize=40&amp;fontColor=36BCF7&amp;fontAlignY=38&amp;desc=AI%20Solutions%20Development%20Specialist&amp;descAlignY=58&amp;descSize=17&amp;descColor=FFFFFF" alt="Intisar Abdulraheem — AI Solutions Development Specialist" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=20&amp;pause=1200&amp;color=36BCF7&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=LLM+Agents+%C2%B7+MCP+Servers+%C2%B7+RAG+Systems;Python+%C2%B7+JavaScript+%C2%B7+n8n+%C2%B7+API+Automation" alt="LLM Agents, MCP Servers, RAG Systems, Python, JavaScript, n8n, and API Automation" />
-
-<p>
-  <a href="https://www.linkedin.com/in/intisar-abdulraheem-97a30a204"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
-  <img src="https://img.shields.io/badge/Jeddah%2C%20Saudi%20Arabia-203A43?style=flat-square&amp;logo=googlemaps&amp;logoColor=white" alt="Jeddah, Saudi Arabia" />
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=22&amp;pause=1200&amp;color=36BCF7&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=AI+Engineer;LLM+Agents+%C2%B7+MCP+Servers+%C2%B7+RAG+Systems;Python+%C2%B7+JavaScript+%C2%B7+n8n+%C2%B7+API+Automation" alt="AI Engineer — LLM Agents, MCP Servers, RAG Systems, Python, JavaScript, n8n, and API Automation" />
 
 </div>
-
-## About
-
-I am an **AI Solutions Development Specialist** based in Jeddah, Saudi Arabia. I design and build practical AI systems — LLM agents, MCP servers, and retrieval-augmented generation (RAG) applications — that connect models to real data, tools, and workflows.
-
-## Featured Projects
-
-### [QuizMe-Telegram-Bot](https://github.com/Intsaar/QuizMe-Telegram-Bot)
-
-An AI-powered Telegram bot that turns PDF study material into interactive quizzes. It uses Gemini Vision to read document pages and generate questions, delivered through an asynchronous Telegram bot pipeline.
-
-`Python` · `Telegram Bot API` · `Gemini Vision` · `Async pipelines`
-
-### [AI-Research-Assistant-RAG](https://github.com/Intsaar/AI-Research-Assistant-RAG)
-
-A tabular RAG research assistant for semantic search and question answering over 7,700+ arXiv AI research papers. Structured metadata and abstracts are indexed in ChromaDB, and Llama-3 (via Groq) generates answers grounded in retrieved sources with citations, served through a Gradio interface.
-
-`LangChain` · `ChromaDB` · `Llama-3 via Groq` · `Gradio` · `Pandas`
 
 ## Tech Stack
 
@@ -48,14 +23,3 @@ A tabular RAG research assistant for semantic search and question answering over
 **Tools / Platforms**
 
 ![MCP Inspector](https://img.shields.io/badge/MCP%20Inspector-6C63FF?style=flat-square) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white) ![APIs](https://img.shields.io/badge/APIs-Integration-2C5364?style=flat-square) ![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white) ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black) ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-
-## Education
-
-- **B.S. in Computer Science** (in progress, expected June 2028)
-- **KAUST Academy** — AI Specialization training
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0D1117&amp;height=80&amp;section=footer&amp;fontColor=36BCF7" alt="" width="100%" />
-
-</div>
